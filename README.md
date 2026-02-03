@@ -56,7 +56,7 @@ I’m passionate about building **student-focused platforms**, solving real-worl
 🔗 **Live Demo:** https://devfellowmust.web.app  
 🔗 **Repository:** https://github.com/MusumbaAbeljr055/DevFollow  
 
-DevFollow is a student-centered social coding platform that helps learners **ask questions freely, share code, collaborate, and build confidence in programming**—just like social media, but for developers.
+DevFollow is a student-centered social coding platform that helps learners **ask questions freely, share code, collaborate, and build confidence in programming**just like social media, but for developers.
 
 ---
 
